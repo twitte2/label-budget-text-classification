@@ -1,0 +1,9 @@
+# zips made for uploading to / downloading from NRP
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

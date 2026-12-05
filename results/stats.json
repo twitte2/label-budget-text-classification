@@ -1,0 +1,175 @@
+{
+  "pool_2023_2024_with_narrative": 1301795,
+  "product_mapping": [
+    {
+      "product_raw": "Checking or savings account",
+      "label": "Checking or savings account",
+      "n": 57502
+    },
+    {
+      "product_raw": "Credit card",
+      "label": "Credit card",
+      "n": 48356
+    },
+    {
+      "product_raw": "Credit card or prepaid card",
+      "label": "Credit card",
+      "n": 21283
+    },
+    {
+      "product_raw": "Credit reporting or other personal consumer reports",
+      "label": "Credit reporting",
+      "n": 754728
+    },
+    {
+      "product_raw": "Credit reporting, credit repair services, or other personal consumer reports",
+      "label": "Credit reporting",
+      "n": 224699
+    },
+    {
+      "product_raw": "Debt collection",
+      "label": "Debt collection",
+      "n": 105898
+    },
+    {
+      "product_raw": "Debt or credit management",
+      "label": "Debt or credit management",
+      "n": 1860
+    },
+    {
+      "product_raw": "Money transfer, virtual currency, or money service",
+      "label": "Money transfer or virtual currency",
+      "n": 18698
+    },
+    {
+      "product_raw": "Mortgage",
+      "label": "Mortgage",
+      "n": 25092
+    },
+    {
+      "product_raw": "Payday loan, title loan, or personal loan",
+      "label": "Payday or personal loan",
+      "n": 2826
+    },
+    {
+      "product_raw": "Payday loan, title loan, personal loan, or advance loan",
+      "label": "Payday or personal loan",
+      "n": 6703
+    },
+    {
+      "product_raw": "Prepaid card",
+      "label": "Prepaid card",
+      "n": 5050
+    },
+    {
+      "product_raw": "Student loan",
+      "label": "Student loan",
+      "n": 14188
+    },
+    {
+      "product_raw": "Vehicle loan or lease",
+      "label": "Vehicle loan or lease",
+      "n": 14912
+    }
+  ],
+  "exact_duplicates_removed": 626689,
+  "label_counts_after_exact_dedup": {
+    "Credit reporting": 390345,
+    "Debt collection": 79800,
+    "Credit card": 58787,
+    "Checking or savings account": 57363,
+    "Mortgage": 25043,
+    "Money transfer or virtual currency": 18623,
+    "Vehicle loan or lease": 14735,
+    "Student loan": 14151,
+    "Payday or personal loan": 9439,
+    "Prepaid card": 4984,
+    "Debt or credit management": 1836
+  },
+  "dropped_labels": {
+    "Prepaid card": 4984,
+    "Debt or credit management": 1836
+  },
+  "candidates": 150000,
+  "near_duplicates_removed": 20332,
+  "nested_class_counts": {
+    "100": {
+      "Credit card": 10,
+      "Credit reporting": 53,
+      "Vehicle loan or lease": 3,
+      "Debt collection": 13,
+      "Student loan": 2,
+      "Checking or savings account": 10,
+      "Payday or personal loan": 2,
+      "Money transfer or virtual currency": 3,
+      "Mortgage": 4
+    },
+    "500": {
+      "Credit reporting": 263,
+      "Vehicle loan or lease": 13,
+      "Debt collection": 66,
+      "Checking or savings account": 50,
+      "Credit card": 50,
+      "Payday or personal loan": 8,
+      "Mortgage": 22,
+      "Student loan": 12,
+      "Money transfer or virtual currency": 16
+    },
+    "2000": {
+      "Credit reporting": 1054,
+      "Student loan": 49,
+      "Vehicle loan or lease": 51,
+      "Debt collection": 262,
+      "Credit card": 202,
+      "Checking or savings account": 198,
+      "Money transfer or virtual currency": 64,
+      "Mortgage": 87,
+      "Payday or personal loan": 33
+    },
+    "10000": {
+      "Credit reporting": 5272,
+      "Debt collection": 1314,
+      "Checking or savings account": 992,
+      "Credit card": 1009,
+      "Student loan": 243,
+      "Vehicle loan or lease": 253,
+      "Mortgage": 433,
+      "Money transfer or virtual currency": 321,
+      "Payday or personal loan": 163
+    },
+    "50000": {
+      "Credit reporting": 26367,
+      "Payday or personal loan": 813,
+      "Credit card": 5044,
+      "Checking or savings account": 4958,
+      "Debt collection": 6568,
+      "Mortgage": 2164,
+      "Student loan": 1216,
+      "Vehicle loan or lease": 1266,
+      "Money transfer or virtual currency": 1604
+    }
+  },
+  "final_total": 70000,
+  "test_counts": {
+    "Credit reporting": 10547,
+    "Debt collection": 2627,
+    "Credit card": 2017,
+    "Checking or savings account": 1983,
+    "Mortgage": 866,
+    "Money transfer or virtual currency": 642,
+    "Vehicle loan or lease": 506,
+    "Student loan": 487,
+    "Payday or personal loan": 325
+  },
+  "train_pool_counts": {
+    "Credit reporting": 26367,
+    "Debt collection": 6568,
+    "Credit card": 5044,
+    "Checking or savings account": 4958,
+    "Mortgage": 2164,
+    "Money transfer or virtual currency": 1604,
+    "Vehicle loan or lease": 1266,
+    "Student loan": 1216,
+    "Payday or personal loan": 813
+  }
+}
